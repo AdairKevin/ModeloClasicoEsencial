@@ -1,0 +1,71 @@
+{
+  "_instrucciones": "Aquí se cambian TODOS los textos, fotos, links y datos de la invitación. Cambia solo lo que está a la derecha de los dos puntos. Los textos aceptan <br /> para saltos de línea. Para ocultar un grupo agrega \"mostrar\": false dentro de él solo si la plantilla lo permite. La fecha de evento.inicio (AAAA-MM-DDTHH:MM) la usan la cuenta regresiva y el calendario. El ícono de cada ubicación es un nombre de Font Awesome (fontawesome.com/icons), por ejemplo fa-church o fa-champagne-glasses.",
+  "pagina": {
+    "titulo": "Invitacion Clasico Esencial"
+  },
+  "evento": {
+    "inicio": "2027-07-05T18:00"
+  },
+  "portada": {
+    "evento": "Mis XV",
+    "nombre": "Nyah Juarez",
+    "foto": "assets/portada.jpg",
+    "fotoAlt": "portada"
+  },
+  "cuentaRegresiva": {
+    "fecha": "05/06/2027",
+    "titulo": "Solo faltan",
+    "dias": "Días",
+    "horas": "Horas",
+    "minutos": "Minutos"
+  },
+  "bienvenida": {
+    "texto": "¡Fuiste invitado a mi fiesta! Me emociona mucho compartir este día tan especial contigo. Prepárate para una noche llena de alegría, sorpresas y momentos inolvidables. ¡Te espero para celebrar juntos!"
+  },
+  "agradecimiento": {
+    "padresTitulo": "A MIS PADRES",
+    "padresTexto": "Gracias por ser parte de este momento tan especial en nuestras vidas.",
+    "padresFirma": "De todo corazon",
+    "padresNombreTitle": "Source Title",
+    "padresNombre": "Nombre",
+    "padrinosTitulo": "A MIS PADRINOS",
+    "padrinosTexto": "Gracias por ser parte de este momento tan especial en nuestras vidas.",
+    "padrinosFirma": "De todo corazon",
+    "padrinosNombreTitle": "Source Title",
+    "padrinosNombre": "Nombre"
+  },
+  "ubicaciones": {
+    "titulo": "Ubicaciones",
+    "lugares": [
+      {
+        "icono": "fa-church",
+        "direccion": "Av. Principal #123<br> Centro, Estado de México",
+        "titulo": "Ceremonia Religiosa",
+        "lugar": "Parroquia San José",
+        "mapa": "",
+        "boton": "Ver ubicación"
+      },
+      {
+        "icono": "fa-champagne-glasses",
+        "direccion": "Calle Jardines #456<br> Estado de México",
+        "titulo": "Recepción",
+        "lugar": "Salón Las Orquídeas",
+        "mapa": "",
+        "boton": "Ver ubicación"
+      }
+    ]
+  },
+  "mesaRegalos": {
+    "titulo": "Mesa de Regalos",
+    "texto": "Tu presencia es el mejor regalo pero si quieres regalarnos algo sera muy bien recibido"
+  },
+  "codigoVestimenta": {
+    "titulo": "Codigo de Vestimenta",
+    "texto": "El codigo de vestimenta es formal, se les invita a vestir de acuerdo a la celebración"
+  },
+  "confirmacion": {
+    "titulo": "Confirmar Asistencia",
+    "frase": "Los mejores momentos merecen ser compartidos, confirma tu asistencia por favor",
+    "boton": "Confirmar Asistencia"
+  }
+}

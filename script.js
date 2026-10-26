@@ -1,3 +1,4 @@
+/* Los datos vienen de contenido.json (los carga motor.js en window.INVITACION) */
 function abrirSobre() {
   const sobre = document.querySelector(".envelope");
   if (!sobre.classList.contains("abierto")) {
@@ -7,7 +8,8 @@ function abrirSobre() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  const DATE_TARGET = new Date("07/05/2027 06:00 PM");
+  // La fecha se cambia en evento.inicio de contenido.json
+  const DATE_TARGET = new Date(window.INVITACION.evento.inicio);
 
   const SPAN_DAYS = document.querySelector("span#days");
   const SPAN_HOURS = document.querySelector("span#hours");
@@ -36,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
     SPAN_DAYS.textContent = REMAINING_DAYS;
     SPAN_HOURS.textContent = REMAINING_HOURS;
     SPAN_MINUTES.textContent = REMAINING_MINUTES;
-    SPAN_SECONDS.textContent = REMAINING_SECONDS;
+    if (SPAN_SECONDS) SPAN_SECONDS.textContent = REMAINING_SECONDS; // este diseño no muestra segundos
   }
 
   updateCountdown();
