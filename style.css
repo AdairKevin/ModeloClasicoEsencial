@@ -415,3 +415,55 @@ td span {
     padding: 35px 25px;
   }
 }
+
+/* ===== PASE (boletos digitales): boleto morado con orilla troquelada. Solo aparece cuando el link trae ?id=CODIGO ===== */
+.pase[hidden],
+.pase:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+.pase {
+  width: min(100% - 2.5rem, 320px);
+  margin: 3rem auto 1rem;
+  text-align: center;
+}
+.pase * {
+  box-sizing: border-box;
+}
+.pase p {
+  margin: 0;
+  padding: 0;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.pase .pase-nombre {
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pase-tarjeta {
+  padding: 2.2rem 2rem 1.6rem;
+  background: #8d00a0;
+  color: #fdf7e5;
+  -webkit-mask:
+    radial-gradient(circle at 0 50%, #0000 7px, #000 7.5px) 0 0 / 51% 20px no-repeat round,
+    radial-gradient(circle at 100% 50%, #0000 7px, #000 7.5px) 100% 0 / 51% 20px no-repeat round;
+  mask:
+    radial-gradient(circle at 0 50%, #0000 7px, #000 7.5px) 0 0 / 51% 20px no-repeat round,
+    radial-gradient(circle at 100% 50%, #0000 7px, #000 7.5px) 100% 0 / 51% 20px no-repeat round;
+}
+.pase .pase-titulo {
+  font: 600 2rem/1.2 "League Script", cursive;
+}
+.pase .pase-reservado {
+  margin-top: 1rem;
+}
+.pase .pase-nombre {
+  font-family: "Italiana", serif;
+  font-size: 2.3rem;
+}
+.pase .pase-lugares {
+  margin-top: 1.4rem;
+  padding-top: 1.1rem;
+  border-top: 2px dashed #fb64ec;
+  font-weight: 600;
+}

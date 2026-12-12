@@ -63,6 +63,11 @@
     "titulo": "Codigo de Vestimenta",
     "texto": "El codigo de vestimenta es formal, se les invita a vestir de acuerdo a la celebración"
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Tu pase",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "titulo": "Confirmar Asistencia",
     "frase": "Los mejores momentos merecen ser compartidos, confirma tu asistencia por favor",

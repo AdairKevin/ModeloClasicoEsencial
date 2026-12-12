@@ -159,6 +159,18 @@
         <p>{{codigoVestimenta.texto}}</p>
       </div>
 
+      <!-- PASE (boletos digitales): solo aparece cuando el link trae ?id=CODIGO -->
+      {{#boletos}}
+      <div class="pase" data-boleto="{{boletos.evento}}" hidden>
+        <div class="pase-tarjeta">
+          <p class="pase-titulo">{{boletos.titulo}}</p>
+          <p class="pase-reservado">{{boletos.reservado}}</p>
+          <p class="pase-nombre" data-boleto-nombre></p>
+          <p class="pase-lugares" data-boleto-lugares></p>
+        </div>
+      </div>
+      {{/boletos}}
+
       <div class="confirmar">
         <span>{{confirmacion.titulo}}</span>
 
@@ -169,6 +181,7 @@
     </div>
 
       <script src="script.js"></script>
+      {{#boletos}}<script src="boletos.js"></script>{{/boletos}}
     </template>
 
     <script src="motor.js"></script>
