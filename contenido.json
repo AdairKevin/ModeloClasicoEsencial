@@ -1,19 +1,19 @@
 {
   "_instrucciones": "Aquí se cambian TODOS los textos, fotos, links y datos de la invitación. Cambia solo lo que está a la derecha de los dos puntos. Los textos aceptan <br /> para saltos de línea. Para ocultar un grupo agrega \"mostrar\": false dentro de él solo si la plantilla lo permite. La fecha de evento.inicio (AAAA-MM-DDTHH:MM) la usan la cuenta regresiva y el calendario. El ícono de cada ubicación es un nombre de Font Awesome (fontawesome.com/icons), por ejemplo fa-church o fa-champagne-glasses.",
   "pagina": {
-    "titulo": "Invitacion Clasico Esencial"
+    "titulo": "Mis XV Valentina · Clásico"
   },
   "evento": {
     "inicio": "2027-07-05T18:00"
   },
   "portada": {
     "evento": "Mis XV",
-    "nombre": "Nyah Juarez",
+    "nombre": "Valentina Ríos",
     "foto": "assets/portada.jpg",
     "fotoAlt": "portada"
   },
   "cuentaRegresiva": {
-    "fecha": "05/06/2027",
+    "fecha": "05/07/2027",
     "titulo": "Solo faltan",
     "dias": "Días",
     "horas": "Horas",
@@ -25,14 +25,14 @@
   "agradecimiento": {
     "padresTitulo": "A MIS PADRES",
     "padresTexto": "Gracias por ser parte de este momento tan especial en nuestras vidas.",
-    "padresFirma": "De todo corazon",
-    "padresNombreTitle": "Source Title",
-    "padresNombre": "Nombre",
+    "padresFirma": "De todo corazón",
+    "padresNombreTitle": "",
+    "padresNombre": "Mariana y Ricardo",
     "padrinosTitulo": "A MIS PADRINOS",
     "padrinosTexto": "Gracias por ser parte de este momento tan especial en nuestras vidas.",
-    "padrinosFirma": "De todo corazon",
-    "padrinosNombreTitle": "Source Title",
-    "padrinosNombre": "Nombre"
+    "padrinosFirma": "De todo corazón",
+    "padrinosNombreTitle": "",
+    "padrinosNombre": "Isabel y Fernando"
   },
   "ubicaciones": {
     "titulo": "Ubicaciones",
@@ -57,11 +57,11 @@
   },
   "mesaRegalos": {
     "titulo": "Mesa de Regalos",
-    "texto": "Tu presencia es el mejor regalo pero si quieres regalarnos algo sera muy bien recibido"
+    "texto": "Tu presencia es el mejor regalo pero si quieres regalarnos algo será muy bien recibido"
   },
   "codigoVestimenta": {
-    "titulo": "Codigo de Vestimenta",
-    "texto": "El codigo de vestimenta es formal, se les invita a vestir de acuerdo a la celebración"
+    "titulo": "Código de Vestimenta",
+    "texto": "El código de vestimenta es formal, se les invita a vestir de acuerdo a la celebración"
   },
   "boletos": {
     "evento": "DEMO",
@@ -71,6 +71,19 @@
   "confirmacion": {
     "titulo": "Confirmar Asistencia",
     "frase": "Los mejores momentos merecen ser compartidos, confirma tu asistencia por favor",
-    "boton": "Confirmar Asistencia"
+    "boton": "Confirmar Asistencia",
+    "whatsapp": "",
+    "mensajeWhatsapp": "¡Hola! Confirmo mi asistencia a los XV años de Valentina."
+  },
+  "footer": {
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20Cl%C3%A1sico%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
   }
 }

@@ -266,7 +266,8 @@ td span {
   color: unset;
 }
 
-.confirmarBtn {
+.confirmar .confirmarBtn {
+  display: inline-block;
   border: none;
   padding: 10px 15px;
   background: #fb64ec;
@@ -466,4 +467,12 @@ td span {
   padding-top: 1.1rem;
   border-top: 2px dashed #fb64ec;
   font-weight: 600;
+}
+
+/* ===== PIE DE MIRAI ===== */
+.pie-mirai {
+  background: #8d00a0;
+  color: #fdf7e5;
+  --pie-titulo: "League Script", serif;
+  --pie-acento: #fdf7e5;
 }
