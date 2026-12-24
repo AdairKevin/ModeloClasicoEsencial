@@ -19,7 +19,8 @@
     
 
     <title>Invitacion Clasico Esencial</title>
-  </head>
+  <link rel="stylesheet" href="mejoras.css">
+</head>
   <body>
     <!-- Todos los textos, fotos y links se editan en contenido.json; aquí solo van variables -->
     <template id="plantilla">
@@ -177,7 +178,7 @@
 
         <p>{{confirmacion.frase}}</p>
 
-        <a class="confirmarBtn" href="{{#confirmacion.whatsapp}}https://wa.me/{{confirmacion.whatsapp}}?text={{confirmacion.mensajeWhatsapp}}{{/confirmacion.whatsapp}}{{^confirmacion.whatsapp}}#{{/confirmacion.whatsapp}}">{{confirmacion.boton}}</a>
+        <a class="confirmarBtn" href="{{#confirmacion.whatsapp}}https://wa.me/{{confirmacion.whatsapp}}?text={{confirmacion.mensajeWhatsapp}}{{/confirmacion.whatsapp}}{{^confirmacion.whatsapp}}https://wa.me/?text={{confirmacion.mensajeWhatsapp}}{{/confirmacion.whatsapp}}" target="_blank" rel="noopener">{{confirmacion.boton}}</a>
       </div>
 
       <!-- Pie de Mirai: igual en todos los modelos, no se quita -->
@@ -197,7 +198,12 @@
       {{/footer}}
     </div>
 
-      <script src="script.js"></script>
+      {{#musica}}
+      <button class="musica-flotante" id="playPauseBtn" type="button" aria-label="Reproducir o pausar la música">▶&#xFE0E;</button>
+      <audio id="audioPlayer" src="{{musica.archivo}}" loop preload="none"></audio>
+      {{/musica}}
+    <script src="mejoras.js"></script>
+    <script src="script.js"></script>
       {{#boletos}}<script src="boletos.js"></script>{{/boletos}}
     </template>
 

@@ -4,7 +4,7 @@
     "titulo": "Mis XV Valentina · Clásico"
   },
   "evento": {
-    "inicio": "2027-07-05T18:00"
+    "inicio": "2027-07-03T18:00"
   },
   "portada": {
     "evento": "Mis XV",
@@ -12,8 +12,12 @@
     "foto": "assets/portada.jpg",
     "fotoAlt": "portada"
   },
+  "musica": {
+    "archivo": "assets/musica.mp3",
+    "cancion": "Vals de la corte (original de Mirai)"
+  },
   "cuentaRegresiva": {
-    "fecha": "05/07/2027",
+    "fecha": "03/07/2027",
     "titulo": "Solo faltan",
     "dias": "Días",
     "horas": "Horas",
@@ -39,18 +43,18 @@
     "lugares": [
       {
         "icono": "fa-church",
-        "direccion": "Av. Principal #123<br> Centro, Estado de México",
+        "direccion": "Av. Principal #123<br> Centro, Estado de México<br> 18:00 hrs",
         "titulo": "Ceremonia Religiosa",
         "lugar": "Parroquia San José",
-        "mapa": "",
+        "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia%20San%20Jos%C3%A9%2C%20Av.%20Principal%20123%2C%20Estado%20de%20M%C3%A9xico",
         "boton": "Ver ubicación"
       },
       {
         "icono": "fa-champagne-glasses",
-        "direccion": "Calle Jardines #456<br> Estado de México",
+        "direccion": "Calle Jardines #456<br> Estado de México<br> Al terminar la ceremonia",
         "titulo": "Recepción",
         "lugar": "Salón Las Orquídeas",
-        "mapa": "",
+        "mapa": "https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n%20Las%20Orqu%C3%ADdeas%2C%20Calle%20Jardines%20456%2C%20Estado%20de%20M%C3%A9xico",
         "boton": "Ver ubicación"
       }
     ]

@@ -45,3 +45,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   setInterval(updateCountdown, MILLISECONDS_OF_A_SECOND);
 });
+
+/* Música: el botón siempre refleja el estado real del audio */
+const audio = document.getElementById("audioPlayer");
+const playPauseBtn = document.getElementById("playPauseBtn");
+if (audio) {
+  playPauseBtn.onclick = () => (audio.paused ? audio.play() : audio.pause());
+  audio.onplay = audio.onpause = () => (playPauseBtn.textContent = audio.paused ? "▶\uFE0E" : "❚❚");
+}

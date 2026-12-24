@@ -1,0 +1,62 @@
+/* MEJORAS: se carga al final y solo afina el diseño (lectura, toque y movimiento). */
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+button:active,
+.btn-mapa:active {
+  scale: 0.97;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.musica-flotante {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #8d00a0;
+  color: #fff;
+  font-size: 1rem;
+  text-shadow: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+/* Mismo rosa, un tono más profundo donde lleva letra encima o es letra */
+td .label {
+  color: #c0229f;
+}
+td span, .card-header1, .confirmar .confirmarBtn {
+  background-color: #c926b2;
+}
+.confirmar .confirmarBtn {
+  padding: 13px 20px;
+  color: #fff;
+}
+.blockquote-footer, .blockquote-footer cite {
+  color: #b01d98;
+}
+.titulo p {
+  margin-top: -14px;
+}
+.titulo p, .texto__fecha, .confirmar span, .mesa__regalos h1, .codigo__vestimenta h1 {
+  -webkit-text-stroke: 0.6px currentColor;
+}
+.texto__fecha {
+  margin-top: -6px;
+}
